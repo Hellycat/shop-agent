@@ -1,0 +1,15 @@
+[project]
+name = "shop-agent"
+version = "0.1.0"
+description = "Агент поддержки магазина онлайн-курсов"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx2",
+    "openai",
+    "pydantic-ai-slim[openai]>=2.83.0",
+]
+
+[dependency-groups]
+web = [
+    "streamlit>=1.69.0",
+]

@@ -1,0 +1,11 @@
+*
+!pyproject.toml
+!uv.lock
+!agent
+!approaches
+!eval/*.py
+!eval/cases.jsonl
+!sandbox/check.py
+!shop
+!chat.py
+**/__pycache__

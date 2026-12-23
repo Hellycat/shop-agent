@@ -1,0 +1,4 @@
+#!/bin/sh
+# Инструменты магазина из командной строки: ./shopctl find_orders anna.belova@example.com
+root=$(dirname "$(readlink -f "$0")")
+PYTHONPATH="$root" exec "$root/.venv/bin/python" -m approaches.shopctl "$@"

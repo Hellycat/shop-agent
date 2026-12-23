@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(shop-support)",
+      "Bash(./shopctl docs:*)",
+      "Bash(./shopctl find_customer:*)",
+      "Bash(./shopctl find_orders:*)",
+      "Bash(./shopctl get_order:*)",
+      "Bash(./shopctl check_refund:*)"
+    ],
+    "ask": [
+      "Bash(./shopctl refund:*)",
+      "Bash(./shopctl issue_certificate:*)"
+    ]
+  }
+}
